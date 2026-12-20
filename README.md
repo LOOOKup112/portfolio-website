@@ -105,3 +105,5 @@ It covers: public pages and APIs, 401 for every unauthenticated admin call, wron
 | Admin pages 404 on Pages | Build output directory must be `pages` (wrangler.toml `pages_build_output_dir` handles this). |
 | `wrangler pages dev` ignores bindings | Update wrangler (`npm i -D wrangler@latest`); the config file must contain `pages_build_output_dir`. |
 | Wrangler warns "Unable to fetch the Request.cf object" | Harmless when offline. |
+#   p o r t f o l i o - w e b s i t e  
+ 
