@@ -1,0 +1,14 @@
+# Copy to .dev.vars for local development. NEVER commit .dev.vars.
+# For production set these as encrypted secrets in Cloudflare Pages (Settings > Variables and Secrets).
+
+# Optional: Cloudflare Turnstile secret (spam protection for the contact form).
+# Also paste the *site key* in Admin > Settings > Security.
+TURNSTILE_SECRET=
+
+# Optional: e-mail notification for new contact messages through Resend (https://resend.com)
+RESEND_API_KEY=
+MAIL_FROM=Portfolio <notifications@your-verified-domain.com>
+NOTIFY_EMAIL=you@example.com
+
+# Optional: random string used to salt the hashed visitor IP stored with contact messages
+IP_HASH_SALT=change-me-to-a-long-random-string

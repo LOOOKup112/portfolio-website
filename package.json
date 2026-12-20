@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal portfolio website with blog CMS on Cloudflare Pages, D1 and R2",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "db:migrate:local": "wrangler d1 migrations apply portfolio-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply portfolio-db --remote",
+    "admin:setup": "node scripts/setup-admin.js --local",
+    "admin:setup:remote": "node scripts/setup-admin.js --remote",
+    "test:smoke": "node scripts/smoke-test.mjs",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}

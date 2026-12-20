@@ -1,0 +1,17 @@
+# Cloudflare Pages project configuration (bindings are defined here, secrets are not).
+name = "portfolio-website"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "./pages"
+
+# D1 database. Replace database_id with the id printed by:  npx wrangler d1 create portfolio-db
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-db"
+database_id = "4c405971-7feb-46a8-830e-92ab54f8fbc4"
+migrations_dir = "migrations"
+
+# R2 bucket for image uploads. Create with:  npx wrangler r2 bucket create portfolio-uploads
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "portfolio-uploads"
+

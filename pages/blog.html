@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog</title>
+  <meta name="description" content="">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/theme.js"></script>
+</head>
+<body data-page="blog">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="container">
+    <div class="page-head"><h1>Blog</h1><p>Articles, tutorials and notes on development and design.</p></div>
+    <form class="search" action="/blog" method="get" role="search"><label class="visually-hidden" for="q">Search articles</label><input id="q" name="q" type="search" placeholder="Search articles…" maxlength="100"><button class="btn btn-primary" type="submit">Search</button></form>
+    <div class="chips" id="cats" aria-label="Categories" style="margin-bottom:.75rem"></div>
+    <div id="tag-wrap" hidden><div class="chips" id="tags" aria-label="Tags" style="margin-bottom:1.5rem"></div></div>
+    <p class="muted" id="result-info" aria-live="polite"></p>
+    <div id="featured" hidden style="margin-bottom:3rem"></div>
+    <div class="grid" id="posts"></div>
+    <nav class="pagination" id="pagination" aria-label="Pagination" style="padding-bottom:4rem"></nav>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="/assets/js/blog.js"></script>
+</body>
+</html>
