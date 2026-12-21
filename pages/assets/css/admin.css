@@ -107,3 +107,9 @@ dialog .dlg-foot { display: flex; justify-content: flex-end; gap: .6rem; padding
 .preview-frame { width: 100%; height: 65vh; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); }
 .list-plain { list-style: none; margin: 0; padding: 0; } .list-plain li { padding: .7rem 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; gap: 1rem; } .list-plain li:last-child { border: 0; }
 .btn-danger-solid { background: var(--danger) !important; color: #fff !important; box-shadow: none !important; }
+
+/* Dashboard layout fixes */
+.side-foot svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.side-foot a, .side-foot button { align-items: center; }
+.admin section.panel { padding: 0; }
+.admin .list-plain.panel-body { padding: 0 1.1rem; }
