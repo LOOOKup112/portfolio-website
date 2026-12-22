@@ -37,9 +37,7 @@ function ask(question, hidden = false) {
 }
 
 function wrangler(extra) {
-  const r = spawnSync('npx', ['wrangler', 'd1', 'execute', DB_NAME, target, ...extra], { encoding: 'utf8', shell: process.platform === 'win32' });
-  if (r.status !== 0) { console.error(r.stdout || ''); console.error(r.stderr || ''); console.error('wrangler failed. Have you created the database and run the migrations?'); process.exit(1); }
-  return r.stdout;
+    const r = spawnSync('npx', ['wrangler', 'd1', 'execute', DB_NAME, target, ...extra.map((a) => process.platform === 'win32' && /\s/.test(a) ? `"${a}"` : a)], { encoding: 'utf8', shell: process.platform === 'win32' });
 }
 
 const q = (s) => `'${String(s).replace(/'/g, "''")}'`;
