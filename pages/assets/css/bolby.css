@@ -1,0 +1,24 @@
+/* ===== Bolby-style theme (public pages only) ===== */
+body:has(> #site-header) { --accent: #ff4c60; --accent-contrast: #fff; --radius: 20px; --font-sans: Rubik, "Segoe UI", sans-serif; --font-serif: Rubik, "Segoe UI", sans-serif; font-family: var(--font-sans); }
+:root:not([data-theme="dark"]) body:has(> #site-header) { --bg: #f9f8fd; --surface: #fff; --surface-2: #f1eefb; --text: #625f7c; --border: #ebe8f6; }
+:root:not([data-theme="dark"]) body:has(> #site-header) :is(h1, h2, h3) { color: #363253; }
+body:has(> #site-header) .cta-band h2 { color: #fff !important; }
+body:has(> #site-header) section.alt { background: transparent; }
+body:has(> #site-header) .card, body:has(> #site-header) .grid > * { border: 0; border-radius: 20px; box-shadow: 0 5px 20px rgba(69,67,96,.1); }
+body:has(> #site-header) .section-head h2 { position: relative; z-index: 0; }
+body:has(> #site-header) .section-head h2::before { content: ""; position: absolute; z-index: -1; left: -14px; top: -10px; width: 36px; height: 36px; background: radial-gradient(#ffd15c 2px, transparent 2.5px) 0 0 / 9px 9px; }
+
+/* centred intro */
+body[data-page="home"] .hero-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 1.5rem; }
+body[data-page="home"] .avatar { order: -1; width: 160px; height: 160px; }
+body[data-page="home"] .avatar img, body[data-page="home"] .avatar .initials { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+body[data-page="home"] .hero .lead { max-width: 62ch; margin-inline: auto; }
+body[data-page="home"] .hero-cta, body[data-page="home"] .socials { justify-content: center; }
+
+/* left sidebar on wide screens */
+@media (min-width: 1000px) {
+  body:has(> #site-header) { padding-left: 240px; }
+  body:has(> #site-header) .site-header { position: fixed; inset: 0 auto 0 0; width: 240px; overflow-y: auto; background: var(--surface); border: 0; box-shadow: 0 5px 20px rgba(69,67,96,.1); backdrop-filter: none; }
+  body:has(> #site-header) .nav { flex-direction: column; justify-content: space-between; height: 100%; width: 100%; padding: 2rem 1rem; }
+  body:has(> #site-header) .nav-links { flex-direction: column; align-items: center; gap: .5rem; }
+}
